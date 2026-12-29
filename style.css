@@ -12,8 +12,8 @@ html,body{
 	/*font-size:14px;*/
 }
 body{
-	font-family: "utopia", helvetica;
 	background-color: #ddd;
+	font-family: garamond,"utopia", helvetica;
 }
 table{
 	width:100%;
@@ -33,6 +33,14 @@ p{
 }
 
 article{
+	background-color:#fff;
+	width: 95%;
+	padding: 10%;
+	margin:2%;
+	padding-top:3%;
+	padding-bottom:5%;
+}
+.homepage{
 	background-color:#fff;
 	width: 90%;
 	padding: 20px;
@@ -101,13 +109,34 @@ li a.navitem:hover{
 /*li a#active.navitem:hover{
 	background-color: #04AA6D;
 }*/
+
 img{
 	float:right;
 	width:100%
 }
-.imagebox{
+.imageboxright{
 	float:right;
 	width: 30%;
+}
+.imageboxleft{
+	float:left;
+	width: 30%;
+}
+.imageboxcenter{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	float:center;
+	width: 60%;
+	padding: 20%;
+	padding-top:0px;
+	padding-bottom:0px;
+}
+.bannerimg{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	float:center;	width: 70%;
 }
 
 .logo{
@@ -122,4 +151,24 @@ img{
 	padding-bottom:0px;
 	display: block;
 	text-align: left;
+}
+.highlighted{
+	float:left;
+	width: 40%;
+	margin: 10px;
+	margin-top: 30px;
+	margin-bottom: 10px;
+	padding-top:0px;
+	padding-bottom:0px;
+	display: block;
+	text-align: left;
+}
+
+.moresoon{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	float:right;
+	width: 50%;
+	height: 100%;
 }
